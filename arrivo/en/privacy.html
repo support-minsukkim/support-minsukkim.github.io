@@ -29,7 +29,7 @@
   <nav><a href="../index.html">← Arrivo</a></nav>
   <main>
     <h1>Arrivo Privacy Policy</h1>
-    <p><strong>Last updated:</strong> 2026-12-08 (previous version: 2026-08-29)</p>
+    <p><strong>Last updated:</strong> 2026-12-09 (previous version: 2026-12-08)</p>
     <p lang="mul"><a href="../privacy.html">한국어</a> · English · <a href="../fr/privacy.html">Français</a> · <a href="../pt/privacy.html">Português</a> · <a href="../es/privacy.html">Español</a> · <a href="../ja/privacy.html">日本語</a> · <a href="../it/privacy.html">Italiano</a> · <a href="../de/privacy.html">Deutsch</a></p>
 
     <h2>App and developer information</h2>
@@ -40,7 +40,7 @@
     </ul>
 
     <h2>What the app does</h2>
-    <p>Arrivo is a personal time-tracking app. When you save a place on the map (a circular or rectangular area) and turn on automatic recording, the app automatically records the times your device enters and leaves that area. There is no account, sign-up, or login, and your places and time records are stored on your device. However, technical data from the map and address lookup features you use, and from the advertising and payment features, may be processed by external services as described below.</p>
+    <p>Arrivo is a personal time-tracking app. When you save a place on the map (a circular or rectangular area) and turn on automatic recording, the app automatically records the times your device enters and leaves that area. There is no account, sign-up, or login, and your places and time records are stored on your device. However, technical data from the map and address lookup features you use, from the advertising and payment features, and from error reports may be processed by external services as described below.</p>
 
     <h2>Data collected or generated</h2>
     <ul>
@@ -52,6 +52,7 @@
       <li><strong>Local beta metric counters</strong>: counts of things like places created, permissions completed, and exports, used for product validation. Stored only on your device and not sent unless you share them yourself as a CSV.</li>
       <li><strong>Map and address lookup requests</strong>: when you use place search, map navigation, or address lookup, the search text or coordinates may be processed by Google Maps and Android Geocoder on Android, and by Apple Maps (MapKit) and CLGeocoder on iOS.</li>
       <li><strong>Ad SDK technical data</strong>: in the free version, Google AdMob may process the device, app, and network data needed to load ads. See “Ads” below for details.</li>
+      <li><strong>Error reports</strong>: when “Send error reports” is on and the app crashes or freezes, the error details and app and device information are sent to Sentry. See “Error reports” below for details.</li>
       <li><strong>Android purchase verification data</strong>: when you purchase or restore Local Plus, the app package name, product ID, and Google Play purchase token are sent to the operator’s HTTPS verification server and verified through the Google Play Developer API.</li>
     </ul>
 
@@ -65,7 +66,7 @@
     <h2>Storage and sharing</h2>
     <ul>
       <li>Saved places, time records, and stay notes are kept in on-device storage. Arrivo provides no cloud backup or account sync of its own, and on Android, app data is excluded from device backup and device-to-device transfer.</li>
-      <li>Time records and settings do not leave your device unless you share a CSV/PDF yourself. Place search text and coordinates, ad technical data, and Android purchase verification data are subject to the external processing described separately in this policy.</li>
+      <li>Time records and settings do not leave your device unless you share a CSV/PDF yourself. Place search text and coordinates, ad technical data, error reports, and Android purchase verification data are subject to the external processing described separately in this policy.</li>
       <li>Exports use each platform’s system share sheet, and once you choose a share target, that target’s privacy policy applies.</li>
     </ul>
 
@@ -87,8 +88,10 @@
     <p>Local Plus is a one-time purchase that provides ad removal and the monthly report package. A monthly subscription taken out previously continues to be honored while it remains valid but is no longer sold. Payments are processed by the Apple App Store / Google Play billing systems, and the developer does not receive payment method information such as card details.</p>
     <p>On Android, when you purchase or restore Local Plus, the purchase token and product information are processed per request by the operator’s HTTPS verification server and the Google Play Developer API to confirm the purchase is valid and to prevent fraudulent use. The verification server does not write the raw purchase token to logs or permanent storage, and the processing by infrastructure providers and Google is subject to each provider’s policies. The app may keep purchase confirmation information on the device in order to restore the purchase.</p>
 
-    <h2>Analytics and error-collection tools</h2>
-    <p>Arrivo contains no analytics SDK and no error-reporting (crash) SDK. The developer can see only the basic statistics that the app stores provide depending on your device settings.</p>
+    <h2>Error reports</h2>
+    <p>To keep the app stable, we use the error-reporting tool Sentry (Functional Software, Inc., United States). When <strong>Send error reports</strong> in Settings is on (default: on), error details (stack trace) and app and device information (app version, OS version, device model, language and time zone) are sent to Sentry if the app crashes or freezes.</p>
+    <p>Places, coordinates, time records, stay notes, device name, the paths you take through the app, and screenshots are not included in error reports, and Sentry is configured not to store IP addresses. Error reports are not linked to a user account or other data, are not used for advertising or tracking, and are deleted after being kept at Sentry for up to 30 days. You can turn this off in Settings at any time; once it is off, nothing is sent from the next error onward.</p>
+    <p>Arrivo contains no analytics SDK. Apart from this, the developer can see only the basic statistics that the app stores provide depending on your device settings.</p>
 
     <h2>Children’s data</h2>
     <p>This app is not designed for children. If the target age group changes, we will re-review each store’s children and family policy requirements before release.</p>
