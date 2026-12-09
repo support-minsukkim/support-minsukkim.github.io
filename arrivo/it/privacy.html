@@ -29,7 +29,7 @@
   <nav><a href="../index.html">← Arrivo</a></nav>
   <main>
     <h1>Informativa sulla privacy di Arrivo</h1>
-    <p><strong>Ultimo aggiornamento:</strong> 2026-12-08 (versione precedente: 2026-08-29)</p>
+    <p><strong>Ultimo aggiornamento:</strong> 2026-12-09 (versione precedente: 2026-12-08)</p>
     <p lang="mul"><a href="../privacy.html">한국어</a> · <a href="../en/privacy.html">English</a> · <a href="../fr/privacy.html">Français</a> · <a href="../pt/privacy.html">Português</a> · <a href="../es/privacy.html">Español</a> · <a href="../ja/privacy.html">日本語</a> · Italiano · <a href="../de/privacy.html">Deutsch</a></p>
 
     <h2>Informazioni sull’app e sullo sviluppatore</h2>
@@ -40,7 +40,7 @@
     </ul>
 
     <h2>Cosa fa l’app</h2>
-    <p>Arrivo è un’app personale per la registrazione del tempo. Quando salvi un luogo sulla mappa (un’area circolare o rettangolare) e attivi la registrazione automatica, il dispositivo registra automaticamente gli orari in cui entra in quell’area e ne esce. Non ci sono account, registrazione né accesso, e i tuoi luoghi e le registrazioni di tempo sono archiviati sul tuo dispositivo. Tuttavia, i dati tecnici delle funzioni di mappa e conversione degli indirizzi che usi, nonché delle funzioni di pubblicità e pagamento, possono essere elaborati da servizi esterni, come descritto di seguito.</p>
+    <p>Arrivo è un’app personale per la registrazione del tempo. Quando salvi un luogo sulla mappa (un’area circolare o rettangolare) e attivi la registrazione automatica, il dispositivo registra automaticamente gli orari in cui entra in quell’area e ne esce. Non ci sono account, registrazione né accesso, e i tuoi luoghi e le registrazioni di tempo sono archiviati sul tuo dispositivo. Tuttavia, i dati tecnici delle funzioni di mappa e conversione degli indirizzi che usi, delle funzioni di pubblicità e pagamento e delle segnalazioni di errore possono essere elaborati da servizi esterni, come descritto di seguito.</p>
 
     <h2>Dati raccolti o generati</h2>
     <ul>
@@ -52,6 +52,7 @@
       <li><strong>Contatori locali di metriche beta</strong>: conteggi di creazione di luoghi, permessi completati, esportazioni e simili, usati per la validazione del prodotto. Archiviati solo sul dispositivo e non inviati, a meno che tu non li condivida in autonomia come CSV.</li>
       <li><strong>Richieste di mappa e conversione degli indirizzi</strong>: quando usi la ricerca di luoghi, lo spostamento sulla mappa o la conversione degli indirizzi, i termini di ricerca o le coordinate possono essere elaborati da Google Maps e Android Geocoder su Android e da Mappe di Apple (MapKit) e CLGeocoder su iOS.</li>
       <li><strong>Dati tecnici dell’SDK pubblicitario</strong>: nella versione gratuita, Google AdMob può elaborare i dati di dispositivo, app e rete necessari per caricare gli annunci. Per i dettagli vedi “Pubblicità” più sotto.</li>
+      <li><strong>Segnalazioni di errore</strong>: quando “Invia segnalazioni di errore” è attivo e l’app si chiude in modo anomalo o si blocca, i dettagli dell’errore e le informazioni su app e dispositivo vengono inviati a Sentry. Per i dettagli vedi “Segnalazioni di errore” più sotto.</li>
       <li><strong>Dati di verifica degli acquisti su Android</strong>: all’acquisto o al ripristino di Local Plus, il nome del pacchetto dell’app, l’ID del prodotto e il token di acquisto di Google Play vengono inviati al server di verifica HTTPS dell’operatore e verificati tramite la Google Play Developer API.</li>
     </ul>
 
@@ -65,7 +66,7 @@
     <h2>Archiviazione e condivisione</h2>
     <ul>
       <li>I luoghi salvati, le registrazioni di tempo e le note sulla permanenza sono conservati nell’archiviazione del dispositivo. Arrivo non offre un proprio backup su cloud né la sincronizzazione dell’account e, su Android, i dati dell’app sono esclusi dal backup del dispositivo e dal trasferimento tra dispositivi.</li>
-      <li>Le registrazioni di tempo e le impostazioni non lasciano il dispositivo a meno che tu non condivida un CSV/PDF in autonomia. I termini di ricerca e le coordinate dei luoghi, i dati tecnici pubblicitari e i dati di verifica degli acquisti su Android sono soggetti all’elaborazione esterna descritta separatamente in questa informativa.</li>
+      <li>Le registrazioni di tempo e le impostazioni non lasciano il dispositivo a meno che tu non condivida un CSV/PDF in autonomia. I termini di ricerca e le coordinate dei luoghi, i dati tecnici pubblicitari, le segnalazioni di errore e i dati di verifica degli acquisti su Android sono soggetti all’elaborazione esterna descritta separatamente in questa informativa.</li>
       <li>L’esportazione usa il foglio di condivisione di sistema di ciascuna piattaforma e, dopo che hai scelto la destinazione di condivisione, si applica l’informativa sulla privacy di quella destinazione.</li>
     </ul>
 
@@ -87,8 +88,10 @@
     <p>Local Plus è un acquisto singolo che offre la rimozione degli annunci e il pacchetto di report mensili. L’abbonamento mensile sottoscritto in precedenza continua a essere riconosciuto finché è valido, ma non viene più venduto. Il pagamento è elaborato dai sistemi di pagamento di Apple App Store / Google Play, e lo sviluppatore non riceve informazioni sul metodo di pagamento, come i dati della carta.</p>
     <p>Su Android, all’acquisto o al ripristino di Local Plus, il token di acquisto e le informazioni sul prodotto vengono elaborati per singola richiesta dal server di verifica HTTPS dell’operatore e dalla Google Play Developer API, per confermare la validità dell’acquisto e prevenire usi fraudolenti. Il server di verifica non registra il token di acquisto originale nei log né in un archivio permanente, e all’elaborazione da parte dei fornitori di infrastruttura e di Google si applicano le politiche di ciascun fornitore. L’app può conservare sul dispositivo le informazioni di conferma dell’acquisto per ripristinarlo.</p>
 
-    <h2>Strumenti di analisi e raccolta degli errori</h2>
-    <p>Arrivo non contiene alcun SDK di analisi né SDK di segnalazione degli errori (crash). Lo sviluppatore può vedere solo le statistiche di base fornite dagli store di app in base alle impostazioni del dispositivo.</p>
+    <h2>Segnalazioni di errore</h2>
+    <p>Per la stabilità dell’app usiamo lo strumento di segnalazione degli errori Sentry (Functional Software, Inc., Stati Uniti). Quando <strong>Invia segnalazioni di errore</strong> nelle impostazioni è attivo (impostazione predefinita: attivo), se l’app si chiude in modo anomalo o si blocca, i dettagli dell’errore (stack trace) e le informazioni su app e dispositivo (versione dell’app, versione del sistema operativo, modello del dispositivo, lingua e fuso orario) vengono inviati a Sentry.</p>
+    <p>Luoghi, coordinate, registrazioni di tempo, note di permanenza, nome del dispositivo, percorsi di utilizzo nell’app e acquisizioni dello schermo non sono inclusi nelle segnalazioni di errore, e Sentry è configurato per non memorizzare gli indirizzi IP. Le segnalazioni di errore non sono collegate a un account utente né ad altri dati, non vengono usate per pubblicità o tracciamento e vengono eliminate dopo essere state conservate su Sentry per un massimo di 30 giorni. Puoi disattivarle in qualsiasi momento nelle impostazioni; una volta disattivate, non viene inviato più nulla a partire dall’errore successivo.</p>
+    <p>Arrivo non contiene alcun SDK di analisi. Oltre a questo, lo sviluppatore può vedere solo le statistiche di base fornite dagli store di app in base alle impostazioni del dispositivo.</p>
 
     <h2>Dati dei minori</h2>
     <p>Questa app non è progettata per i minori. Se cambia la fascia d’età di destinazione, i requisiti della politica per bambini e famiglie di ciascuno store verranno riesaminati prima del rilascio.</p>

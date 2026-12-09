@@ -29,7 +29,7 @@
   <nav><a href="../index.html">← Arrivo</a></nav>
   <main>
     <h1>Política de privacidad de Arrivo</h1>
-    <p><strong>Última actualización:</strong> 2026-12-08 (versión anterior: 2026-08-29)</p>
+    <p><strong>Última actualización:</strong> 2026-12-09 (versión anterior: 2026-12-08)</p>
     <p lang="mul"><a href="../privacy.html">한국어</a> · <a href="../en/privacy.html">English</a> · <a href="../fr/privacy.html">Français</a> · <a href="../pt/privacy.html">Português</a> · Español · <a href="../ja/privacy.html">日本語</a> · <a href="../it/privacy.html">Italiano</a> · <a href="../de/privacy.html">Deutsch</a></p>
 
     <h2>Información de la app y del desarrollador</h2>
@@ -40,7 +40,7 @@
     </ul>
 
     <h2>Qué hace la app</h2>
-    <p>Arrivo es una app personal de registro de tiempo. Cuando guardas un lugar en el mapa (un área circular o rectangular) y activas el registro automático, el dispositivo registra automáticamente las horas en que entra y sale de esa área. No hay cuenta, registro ni inicio de sesión, y tus lugares y registros de tiempo se almacenan en tu dispositivo. Sin embargo, los datos técnicos de las funciones de mapa y conversión de direcciones que utilizas, así como de las funciones de anuncios y pagos, pueden ser procesados por servicios externos, como se describe más abajo.</p>
+    <p>Arrivo es una app personal de registro de tiempo. Cuando guardas un lugar en el mapa (un área circular o rectangular) y activas el registro automático, el dispositivo registra automáticamente las horas en que entra y sale de esa área. No hay cuenta, registro ni inicio de sesión, y tus lugares y registros de tiempo se almacenan en tu dispositivo. Sin embargo, los datos técnicos de las funciones de mapa y conversión de direcciones que utilizas, de las funciones de anuncios y pagos y de los informes de errores pueden ser procesados por servicios externos, como se describe más abajo.</p>
 
     <h2>Datos recopilados o generados</h2>
     <ul>
@@ -52,6 +52,7 @@
       <li><strong>Contadores locales de métricas beta</strong>: recuentos de creación de lugares, permisos completados, exportaciones, etc., usados para validar el producto. Se almacenan solo en el dispositivo y no se envían, salvo que los compartas por tu cuenta como CSV.</li>
       <li><strong>Solicitudes de mapa y conversión de direcciones</strong>: cuando usas la búsqueda de lugares, el desplazamiento por el mapa o la conversión de direcciones, los términos de búsqueda o las coordenadas pueden ser procesados por Google Maps y Android Geocoder en Android, y por Mapas de Apple (MapKit) y CLGeocoder en iOS.</li>
       <li><strong>Datos técnicos del SDK de anuncios</strong>: en la versión gratuita, Google AdMob puede procesar los datos de dispositivo, app y red necesarios para cargar anuncios. Consulta los detalles en “Anuncios” más abajo.</li>
+      <li><strong>Informes de errores</strong>: cuando “Enviar informes de errores” está activado y la app se cierra de forma inesperada o se bloquea, los detalles del error y la información de la app y del dispositivo se envían a Sentry. Consulta los detalles en “Informes de errores” más abajo.</li>
       <li><strong>Datos de verificación de compra en Android</strong>: al comprar o restaurar Local Plus, el nombre del paquete de la app, el ID del producto y el token de compra de Google Play se envían al servidor de verificación HTTPS del operador y se comprueban mediante la Google Play Developer API.</li>
     </ul>
 
@@ -65,7 +66,7 @@
     <h2>Almacenamiento y uso compartido</h2>
     <ul>
       <li>Los lugares guardados, los registros de tiempo y las notas de estancia se conservan en el almacenamiento del dispositivo. Arrivo no ofrece copia de seguridad propia en la nube ni sincronización de cuenta y, en Android, los datos de la app quedan excluidos de la copia de seguridad del dispositivo y de la transferencia entre dispositivos.</li>
-      <li>Los registros de tiempo y los ajustes no salen del dispositivo, salvo que compartas un CSV/PDF por tu cuenta. Los términos de búsqueda y las coordenadas de lugares, los datos técnicos de anuncios y los datos de verificación de compra en Android están sujetos al procesamiento externo descrito por separado en esta política.</li>
+      <li>Los registros de tiempo y los ajustes no salen del dispositivo, salvo que compartas un CSV/PDF por tu cuenta. Los términos de búsqueda y las coordenadas de lugares, los datos técnicos de anuncios, los informes de errores y los datos de verificación de compra en Android están sujetos al procesamiento externo descrito por separado en esta política.</li>
       <li>La exportación usa la hoja de compartir del sistema de cada plataforma y, una vez que eliges el destino, se aplica la política de privacidad de ese destino.</li>
     </ul>
 
@@ -87,8 +88,10 @@
     <p>Local Plus es una compra única que ofrece la eliminación de anuncios y el paquete de informes mensuales. La suscripción mensual contratada anteriormente se sigue reconociendo mientras sea válida, pero ya no se vende. El pago lo procesan los sistemas de cobro de Apple App Store / Google Play, y el desarrollador no recibe información del medio de pago, como los datos de la tarjeta.</p>
     <p>En Android, al comprar o restaurar Local Plus, el token de compra y la información del producto se procesan por solicitud en el servidor de verificación HTTPS del operador y en la Google Play Developer API para confirmar la validez de la compra y evitar usos fraudulentos. El servidor de verificación no registra el token de compra original en logs ni en almacenamiento permanente, y el procesamiento por parte de los proveedores de infraestructura y de Google está sujeto a las políticas de cada proveedor. La app puede guardar en el dispositivo la información de confirmación de compra para restaurarla.</p>
 
-    <h2>Herramientas de análisis y recopilación de errores</h2>
-    <p>Arrivo no incluye ningún SDK de análisis ni de informes de errores (fallos). El desarrollador solo puede ver las estadísticas básicas que ofrecen las tiendas de apps según los ajustes del dispositivo.</p>
+    <h2>Informes de errores</h2>
+    <p>Para mantener la app estable, usamos la herramienta de informes de errores Sentry (Functional Software, Inc., Estados Unidos). Cuando <strong>Enviar informes de errores</strong> está activado en los ajustes (por defecto: activado), si la app se cierra de forma inesperada o se bloquea, los detalles del error (stack trace) y la información de la app y del dispositivo (versión de la app, versión del SO, modelo del dispositivo, idioma y zona horaria) se envían a Sentry.</p>
+    <p>Los lugares, las coordenadas, los registros de tiempo, las notas de estancia, el nombre del dispositivo, los recorridos de uso dentro de la app y las capturas de pantalla no se incluyen en los informes de errores, y Sentry está configurado para no almacenar direcciones IP. Los informes de errores no se vinculan a una cuenta de usuario ni a otros datos, no se usan para publicidad ni seguimiento y se eliminan tras conservarse en Sentry un máximo de 30 días. Puedes desactivarlo en los ajustes en cualquier momento; una vez desactivado, no se envía nada a partir del siguiente error.</p>
+    <p>Arrivo no incluye ningún SDK de análisis. Aparte de esto, el desarrollador solo puede ver las estadísticas básicas que ofrecen las tiendas de apps según los ajustes del dispositivo.</p>
 
     <h2>Datos de menores</h2>
     <p>Esta app no está diseñada para menores. Si cambia el público objetivo por edad, se volverán a revisar los requisitos de la política de menores y familias de cada tienda antes del lanzamiento.</p>
