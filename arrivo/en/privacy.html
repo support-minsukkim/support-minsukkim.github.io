@@ -29,7 +29,7 @@
   <nav><a href="../index.html">← Arrivo</a></nav>
   <main>
     <h1>Arrivo Privacy Policy</h1>
-    <p><strong>Last updated:</strong> 2026-12-13 (previous version: 2026-12-09)</p>
+    <p><strong>Last updated:</strong> 2026-12-14 (previous version: 2026-12-13)</p>
     <p lang="mul"><a href="../privacy.html">한국어</a> · English · <a href="../fr/privacy.html">Français</a> · <a href="../pt/privacy.html">Português</a> · <a href="../es/privacy.html">Español</a> · <a href="../ja/privacy.html">日本語</a> · <a href="../it/privacy.html">Italiano</a> · <a href="../de/privacy.html">Deutsch</a></p>
 
     <h2>App and developer information</h2>
@@ -53,6 +53,7 @@
       <li><strong>Map and address lookup requests</strong>: when you use place search, map navigation, or address lookup, the search text or coordinates may be processed by Google Maps and Android Geocoder on Android, and by Apple Maps (MapKit) and CLGeocoder on iOS.</li>
       <li><strong>Ad SDK technical data</strong>: in the free version, Google AdMob may process the device, app, and network data needed to load ads. See “Ads” below for details.</li>
       <li><strong>Error reports</strong>: when “Send error reports” is on and the app crashes or freezes, the error details and app and device information are sent to Sentry. See “Error reports” below for details.</li>
+      <li><strong>Anonymous usage statistics (from version 1.13)</strong>: when “Send error reports &amp; usage stats” is on, a newly installed app sends, once per step, whether a setup step was reached. See “Anonymous usage statistics” below for details.</li>
       <li><strong>Android purchase verification data</strong>: when you purchase or restore Local Plus, the app package name, product ID, and Google Play purchase token are sent to the operator’s HTTPS verification server and verified through the Google Play Developer API.</li>
     </ul>
 
@@ -66,7 +67,7 @@
     <h2>Storage and sharing</h2>
     <ul>
       <li>Saved places, time records, and stay notes are kept in on-device storage. Arrivo provides no cloud backup or account sync of its own, and on Android, app data is excluded from device backup and device-to-device transfer.</li>
-      <li>Time records and settings do not leave your device unless you share a CSV/PDF yourself. Place search text and coordinates, ad technical data, error reports, and Android purchase verification data are subject to the external processing described separately in this policy.</li>
+      <li>Time records and settings do not leave your device unless you share a CSV/PDF yourself. Place search text and coordinates, ad technical data, error reports, anonymous usage statistics, and Android purchase verification data are subject to the external processing described separately in this policy.</li>
       <li>Exports use each platform’s system share sheet, and once you choose a share target, that target’s privacy policy applies.</li>
     </ul>
 
@@ -93,6 +94,11 @@
     <p>To keep the app stable, we use the error-reporting tool Sentry (Functional Software, Inc., United States). When <strong>Send error reports</strong> in Settings is on (default: on), error details (stack trace) and app and device information (app version, OS version, device model, language and time zone) are sent to Sentry if the app crashes or freezes.</p>
     <p>Places, coordinates, time records, stay notes, device name, the paths you take through the app, and screenshots are not included in error reports, and Sentry is configured not to store IP addresses. Error reports are not linked to a user account or other data, are not used for advertising or tracking, and are deleted after being kept at Sentry for up to 30 days. You can turn this off in Settings at any time; once it is off, nothing is sent from the next error onward.</p>
     <p>Arrivo contains no analytics SDK. Apart from this, the developer can see only the basic statistics that the app stores provide depending on your device settings.</p>
+
+    <h2>Anonymous usage statistics</h2>
+    <p>From version 1.13, we collect anonymous counts to learn at which setup step new users run into difficulty. Each install sends, only once per step, whether it reached: the first launch, the first saved place, “Always” location access, the first automatic record, and returning at least 1, 7, and 30 days after the first launch. The only information sent with this is the platform (Android or iOS) and the app version.</p>
+    <p>No device, user, or advertising identifier, location, place, time record, note, or exact time is sent. The counts are received by Arrivo’s server running on Cloudflare (Cloudflare, Inc., United States) and stored only as daily totals. Your IP address is checked momentarily to block excessive requests but is not stored, and the counts are not used for advertising or tracking. Installs that already existed before version 1.13 do not send them.</p>
+    <p>From version 1.13, a single setting, <strong>Send error reports &amp; usage stats</strong> (default: on, previously named Send error reports), turns both error reports and usage statistics on or off. Once it is off, neither is sent. Because the counts contain no identifying information, we cannot find or delete a specific device’s share of totals already sent.</p>
 
     <h2>Children’s data</h2>
     <p>This app is not designed for children. If the target age group changes, we will re-review each store’s children and family policy requirements before release.</p>

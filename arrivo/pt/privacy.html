@@ -29,7 +29,7 @@
   <nav><a href="../index.html">← Arrivo</a></nav>
   <main>
     <h1>Política de Privacidade do Arrivo</h1>
-    <p><strong>Última atualização:</strong> 2026-12-13 (versão anterior: 2026-12-09)</p>
+    <p><strong>Última atualização:</strong> 2026-12-14 (versão anterior: 2026-12-13)</p>
     <p lang="mul"><a href="../privacy.html">한국어</a> · <a href="../en/privacy.html">English</a> · <a href="../fr/privacy.html">Français</a> · Português · <a href="../es/privacy.html">Español</a> · <a href="../ja/privacy.html">日本語</a> · <a href="../it/privacy.html">Italiano</a> · <a href="../de/privacy.html">Deutsch</a></p>
 
     <h2>Informações do app e do desenvolvedor</h2>
@@ -53,6 +53,7 @@
       <li><strong>Solicitações de mapa e conversão de endereço</strong>: quando você usa a busca de locais, a navegação no mapa ou a conversão de endereço, os termos de busca ou as coordenadas podem ser processados pelo Google Maps e pelo Android Geocoder no Android, e pelo Mapas da Apple (MapKit) e pelo CLGeocoder no iOS.</li>
       <li><strong>Dados técnicos do SDK de anúncios</strong>: na versão gratuita, o Google AdMob pode processar dados do dispositivo, do app e da rede necessários para carregar anúncios. Veja os detalhes em “Anúncios” abaixo.</li>
       <li><strong>Relatórios de erro</strong>: quando “Enviar relatórios de erro” está ativado e o app fecha inesperadamente ou trava, os detalhes do erro e as informações do app e do dispositivo são enviados ao Sentry. Veja os detalhes em “Relatórios de erro” abaixo.</li>
+      <li><strong>Estatísticas de uso anônimas (a partir da versão 1.13)</strong>: quando “Enviar erros e estatísticas de uso” está ativado, um app recém-instalado informa, uma única vez por etapa, se uma etapa de configuração foi alcançada. Veja os detalhes em “Estatísticas de uso anônimas” abaixo.</li>
       <li><strong>Dados de verificação de compra no Android</strong>: ao comprar ou restaurar o Local Plus, o nome do pacote do app, o ID do produto e o token de compra do Google Play são enviados ao servidor de verificação HTTPS do operador e confirmados pela Google Play Developer API.</li>
     </ul>
 
@@ -66,7 +67,7 @@
     <h2>Armazenamento e compartilhamento</h2>
     <ul>
       <li>Locais salvos, registros de tempo e notas de permanência ficam guardados no armazenamento do dispositivo. O Arrivo não oferece backup próprio na nuvem nem sincronização de conta e, no Android, os dados do app são excluídos do backup do dispositivo e da transferência entre dispositivos.</li>
-      <li>Registros de tempo e configurações não saem do dispositivo, a menos que você mesmo compartilhe um CSV/PDF. Os termos de busca e as coordenadas de locais, os dados técnicos de anúncios, os relatórios de erro e os dados de verificação de compra no Android estão sujeitos ao processamento externo descrito separadamente nesta política.</li>
+      <li>Registros de tempo e configurações não saem do dispositivo, a menos que você mesmo compartilhe um CSV/PDF. Os termos de busca e as coordenadas de locais, os dados técnicos de anúncios, os relatórios de erro, as estatísticas de uso anônimas e os dados de verificação de compra no Android estão sujeitos ao processamento externo descrito separadamente nesta política.</li>
       <li>A exportação usa a folha de compartilhamento do sistema de cada plataforma e, depois que você escolhe o destino do compartilhamento, aplica-se a política de privacidade desse destino.</li>
     </ul>
 
@@ -93,6 +94,11 @@
     <p>Para manter o app estável, usamos a ferramenta de relatórios de erro Sentry (Functional Software, Inc., Estados Unidos). Quando <strong>Enviar relatórios de erro</strong> está ativado nas configurações (padrão: ativado), se o app fechar inesperadamente ou travar, os detalhes do erro (stack trace) e as informações do app e do dispositivo (versão do app, versão do SO, modelo do dispositivo, idioma e fuso horário) são enviados ao Sentry.</p>
     <p>Locais, coordenadas, registros de tempo, notas de permanência, nome do dispositivo, caminhos de uso no app e capturas de tela não são incluídos nos relatórios de erro, e o Sentry está configurado para não armazenar endereços IP. Os relatórios de erro não são vinculados a uma conta de usuário nem a outros dados, não são usados para publicidade ou rastreamento e são excluídos após ficarem armazenados no Sentry por até 30 dias. Você pode desativar a qualquer momento nas configurações; depois de desativado, nada é enviado a partir do próximo erro.</p>
     <p>O Arrivo não possui SDK de análise. Além disso, o desenvolvedor só consegue ver as estatísticas básicas que as lojas de apps fornecem conforme as configurações do dispositivo.</p>
+
+    <h2>Estatísticas de uso anônimas</h2>
+    <p>A partir da versão 1.13, coletamos contagens anônimas para saber em qual etapa de configuração os novos usuários têm dificuldade. Cada instalação informa, uma única vez por etapa, se alcançou: a primeira abertura, o primeiro local salvo, o acesso à localização “Sempre”, o primeiro registro automático e o retorno pelo menos 1, 7 e 30 dias após a primeira abertura. As únicas informações enviadas junto são a plataforma (Android ou iOS) e a versão do app.</p>
+    <p>Nenhum identificador de dispositivo, de usuário ou de publicidade, localização, local, registro de tempo, nota ou horário exato é enviado. As contagens são recebidas pelo servidor do Arrivo, hospedado na Cloudflare (Cloudflare, Inc., Estados Unidos), e guardadas apenas como totais diários. Seu endereço IP é verificado momentaneamente para bloquear solicitações excessivas, mas não é armazenado, e as contagens não são usadas para publicidade ou rastreamento. Instalações anteriores à versão 1.13 não enviam esses dados.</p>
+    <p>A partir da versão 1.13, uma única configuração, <strong>Enviar erros e estatísticas de uso</strong> (padrão: ativado, antes chamada Enviar relatórios de erro), ativa ou desativa tanto os relatórios de erro quanto as estatísticas de uso. Depois de desativada, nenhum dos dois é enviado. Como as contagens não contêm informações de identificação, não é possível localizar nem excluir a parte de um dispositivo específico nos totais já enviados.</p>
 
     <h2>Dados de crianças</h2>
     <p>Este app não foi projetado para crianças. Se o público-alvo etário mudar, os requisitos da política de crianças e famílias de cada loja serão reavaliados antes do lançamento.</p>
