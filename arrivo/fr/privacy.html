@@ -29,7 +29,7 @@
   <nav><a href="../index.html">← Arrivo</a></nav>
   <main>
     <h1>Politique de confidentialité d’Arrivo</h1>
-    <p><strong>Dernière mise à jour :</strong> 2026-12-13 (version précédente : 2026-12-09)</p>
+    <p><strong>Dernière mise à jour :</strong> 2026-12-14 (version précédente : 2026-12-13)</p>
     <p lang="mul"><a href="../privacy.html">한국어</a> · <a href="../en/privacy.html">English</a> · Français · <a href="../pt/privacy.html">Português</a> · <a href="../es/privacy.html">Español</a> · <a href="../ja/privacy.html">日本語</a> · <a href="../it/privacy.html">Italiano</a> · <a href="../de/privacy.html">Deutsch</a></p>
 
     <h2>Informations sur l’application et le développeur</h2>
@@ -53,6 +53,7 @@
       <li><strong>Requêtes de carte et de conversion d’adresse</strong> : lorsque vous utilisez la recherche de lieux, le déplacement sur la carte ou la conversion d’adresse, les termes de recherche ou les coordonnées peuvent être traités par Google Maps et Android Geocoder sur Android, et par Plans d’Apple (MapKit) et CLGeocoder sur iOS.</li>
       <li><strong>Données techniques du SDK publicitaire</strong> : dans la version gratuite, Google AdMob peut traiter les données d’appareil, d’app et de réseau nécessaires au chargement des publicités. Pour plus de détails, voir « Publicité » ci-dessous.</li>
       <li><strong>Rapports d’erreur</strong> : lorsque « Envoyer les rapports d'erreur » est activé et que l’app plante ou se bloque, les détails de l’erreur et les informations sur l’app et l’appareil sont transmis à Sentry. Pour plus de détails, voir « Rapports d’erreur » ci-dessous.</li>
+      <li><strong>Statistiques d’utilisation anonymes (à partir de la version 1.13)</strong> : lorsque « Envoyer erreurs et statistiques » est activé, une app nouvellement installée indique, une seule fois par étape, si une étape de configuration a été atteinte. Pour plus de détails, voir « Statistiques d’utilisation anonymes » ci-dessous.</li>
       <li><strong>Données de vérification d’achat Android</strong> : lors de l’achat ou de la restauration de Local Plus, le nom du package de l’app, l’identifiant du produit et le jeton d’achat Google Play sont transmis au serveur de vérification HTTPS de l’exploitant et vérifiés via la Google Play Developer API.</li>
     </ul>
 
@@ -66,7 +67,7 @@
     <h2>Stockage et partage</h2>
     <ul>
       <li>Les lieux enregistrés, les enregistrements horaires et les notes de séjour sont conservés dans le stockage de l’appareil. Arrivo ne propose ni sauvegarde cloud propre ni synchronisation de compte, et sur Android, les données de l’app sont exclues de la sauvegarde de l’appareil et du transfert d’un appareil à l’autre.</li>
-      <li>Les enregistrements horaires et les réglages ne quittent pas l’appareil, sauf si vous partagez vous-même un CSV/PDF. Les termes de recherche et coordonnées de lieux, les données techniques publicitaires, les rapports d’erreur et les données de vérification d’achat Android sont soumis aux traitements externes décrits séparément dans cette politique.</li>
+      <li>Les enregistrements horaires et les réglages ne quittent pas l’appareil, sauf si vous partagez vous-même un CSV/PDF. Les termes de recherche et coordonnées de lieux, les données techniques publicitaires, les rapports d’erreur, les statistiques d’utilisation anonymes et les données de vérification d’achat Android sont soumis aux traitements externes décrits séparément dans cette politique.</li>
       <li>L’export utilise la feuille de partage système de chaque plateforme, et une fois la destination de partage choisie, la politique de confidentialité de cette destination s’applique.</li>
     </ul>
 
@@ -93,6 +94,11 @@
     <p>Pour assurer la stabilité de l’application, nous utilisons l’outil de rapport d’erreurs Sentry (Functional Software, Inc., États-Unis). Lorsque <strong>Envoyer les rapports d'erreur</strong> est activé dans les réglages (par défaut : activé), si l’application plante ou se bloque, les détails de l’erreur (trace de la pile) et les informations sur l’app et l’appareil (version de l’app, version de l’OS, modèle de l’appareil, langue et fuseau horaire) sont transmis à Sentry.</p>
     <p>Les lieux, coordonnées, enregistrements horaires, notes de séjour, nom de l’appareil, parcours d’utilisation dans l’app et captures d’écran ne sont pas inclus dans les rapports d’erreur, et Sentry est configuré pour ne pas stocker les adresses IP. Les rapports d’erreur ne sont liés ni à un compte utilisateur ni à d’autres données, ne servent ni à la publicité ni au suivi, et sont supprimés après une conservation de 30 jours maximum chez Sentry. Vous pouvez les désactiver à tout moment dans les réglages ; une fois désactivés, plus rien n’est transmis à partir de l’erreur suivante.</p>
     <p>Arrivo ne contient aucun SDK d’analyse. En dehors de cela, le développeur ne peut consulter que les statistiques de base fournies par les magasins d’applications selon les réglages de votre appareil.</p>
+
+    <h2>Statistiques d’utilisation anonymes</h2>
+    <p>À partir de la version 1.13, nous recueillons des décomptes anonymes pour savoir à quelle étape de configuration les nouveaux utilisateurs rencontrent des difficultés. Chaque installation indique, une seule fois par étape, si elle a atteint : le premier lancement, le premier lieu enregistré, l’accès à la position « Toujours », le premier enregistrement automatique, et un retour au moins 1, 7 et 30 jours après le premier lancement. Les seules informations jointes sont la plateforme (Android ou iOS) et la version de l’app.</p>
+    <p>Aucun identifiant d’appareil, d’utilisateur ou publicitaire, aucune position, aucun lieu, enregistrement horaire, note ni heure exacte n’est envoyé. Les décomptes sont reçus par le serveur d’Arrivo hébergé chez Cloudflare (Cloudflare, Inc., États-Unis) et conservés uniquement sous forme de totaux quotidiens. Votre adresse IP est vérifiée momentanément pour bloquer les requêtes excessives, mais elle n’est pas stockée, et les décomptes ne servent ni à la publicité ni au suivi. Les installations antérieures à la version 1.13 n’en envoient pas.</p>
+    <p>À partir de la version 1.13, un seul réglage, <strong>Envoyer erreurs et statistiques</strong> (par défaut : activé, auparavant nommé Envoyer les rapports d’erreur), active ou désactive à la fois les rapports d’erreur et les statistiques d’utilisation. Une fois désactivé, plus rien n’est envoyé. Comme les décomptes ne contiennent aucune information d’identification, il est impossible de retrouver ou de supprimer la part d’un appareil donné dans les totaux déjà envoyés.</p>
 
     <h2>Données des enfants</h2>
     <p>Cette app n’est pas conçue pour les enfants. Si la tranche d’âge ciblée change, les exigences de la politique relative aux enfants et aux familles de chaque magasin seront réexaminées avant la publication.</p>
