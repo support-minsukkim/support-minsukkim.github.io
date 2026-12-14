@@ -29,7 +29,7 @@
   <nav><a href="../index.html">← Arrivo</a></nav>
   <main>
     <h1>Política de privacidad de Arrivo</h1>
-    <p><strong>Última actualización:</strong> 2026-12-13 (versión anterior: 2026-12-09)</p>
+    <p><strong>Última actualización:</strong> 2026-12-14 (versión anterior: 2026-12-13)</p>
     <p lang="mul"><a href="../privacy.html">한국어</a> · <a href="../en/privacy.html">English</a> · <a href="../fr/privacy.html">Français</a> · <a href="../pt/privacy.html">Português</a> · Español · <a href="../ja/privacy.html">日本語</a> · <a href="../it/privacy.html">Italiano</a> · <a href="../de/privacy.html">Deutsch</a></p>
 
     <h2>Información de la app y del desarrollador</h2>
@@ -53,6 +53,7 @@
       <li><strong>Solicitudes de mapa y conversión de direcciones</strong>: cuando usas la búsqueda de lugares, el desplazamiento por el mapa o la conversión de direcciones, los términos de búsqueda o las coordenadas pueden ser procesados por Google Maps y Android Geocoder en Android, y por Mapas de Apple (MapKit) y CLGeocoder en iOS.</li>
       <li><strong>Datos técnicos del SDK de anuncios</strong>: en la versión gratuita, Google AdMob puede procesar los datos de dispositivo, app y red necesarios para cargar anuncios. Consulta los detalles en “Anuncios” más abajo.</li>
       <li><strong>Informes de errores</strong>: cuando “Enviar informes de errores” está activado y la app se cierra de forma inesperada o se bloquea, los detalles del error y la información de la app y del dispositivo se envían a Sentry. Consulta los detalles en “Informes de errores” más abajo.</li>
+      <li><strong>Estadísticas de uso anónimas (a partir de la versión 1.13)</strong>: cuando “Enviar errores y estadísticas de uso” está activado, una app recién instalada indica, una sola vez por paso, si se alcanzó un paso de configuración. Consulta los detalles en “Estadísticas de uso anónimas” más abajo.</li>
       <li><strong>Datos de verificación de compra en Android</strong>: al comprar o restaurar Local Plus, el nombre del paquete de la app, el ID del producto y el token de compra de Google Play se envían al servidor de verificación HTTPS del operador y se comprueban mediante la Google Play Developer API.</li>
     </ul>
 
@@ -66,7 +67,7 @@
     <h2>Almacenamiento y uso compartido</h2>
     <ul>
       <li>Los lugares guardados, los registros de tiempo y las notas de estancia se conservan en el almacenamiento del dispositivo. Arrivo no ofrece copia de seguridad propia en la nube ni sincronización de cuenta y, en Android, los datos de la app quedan excluidos de la copia de seguridad del dispositivo y de la transferencia entre dispositivos.</li>
-      <li>Los registros de tiempo y los ajustes no salen del dispositivo, salvo que compartas un CSV/PDF por tu cuenta. Los términos de búsqueda y las coordenadas de lugares, los datos técnicos de anuncios, los informes de errores y los datos de verificación de compra en Android están sujetos al procesamiento externo descrito por separado en esta política.</li>
+      <li>Los registros de tiempo y los ajustes no salen del dispositivo, salvo que compartas un CSV/PDF por tu cuenta. Los términos de búsqueda y las coordenadas de lugares, los datos técnicos de anuncios, los informes de errores, las estadísticas de uso anónimas y los datos de verificación de compra en Android están sujetos al procesamiento externo descrito por separado en esta política.</li>
       <li>La exportación usa la hoja de compartir del sistema de cada plataforma y, una vez que eliges el destino, se aplica la política de privacidad de ese destino.</li>
     </ul>
 
@@ -93,6 +94,11 @@
     <p>Para mantener la app estable, usamos la herramienta de informes de errores Sentry (Functional Software, Inc., Estados Unidos). Cuando <strong>Enviar informes de errores</strong> está activado en los ajustes (por defecto: activado), si la app se cierra de forma inesperada o se bloquea, los detalles del error (stack trace) y la información de la app y del dispositivo (versión de la app, versión del SO, modelo del dispositivo, idioma y zona horaria) se envían a Sentry.</p>
     <p>Los lugares, las coordenadas, los registros de tiempo, las notas de estancia, el nombre del dispositivo, los recorridos de uso dentro de la app y las capturas de pantalla no se incluyen en los informes de errores, y Sentry está configurado para no almacenar direcciones IP. Los informes de errores no se vinculan a una cuenta de usuario ni a otros datos, no se usan para publicidad ni seguimiento y se eliminan tras conservarse en Sentry un máximo de 30 días. Puedes desactivarlo en los ajustes en cualquier momento; una vez desactivado, no se envía nada a partir del siguiente error.</p>
     <p>Arrivo no incluye ningún SDK de análisis. Aparte de esto, el desarrollador solo puede ver las estadísticas básicas que ofrecen las tiendas de apps según los ajustes del dispositivo.</p>
+
+    <h2>Estadísticas de uso anónimas</h2>
+    <p>A partir de la versión 1.13, recopilamos recuentos anónimos para saber en qué paso de configuración tienen dificultades los usuarios nuevos. Cada instalación indica, una sola vez por paso, si ha alcanzado: la primera apertura, el primer lugar guardado, el acceso a la ubicación “Siempre”, el primer registro automático y el regreso al menos 1, 7 y 30 días después de la primera apertura. La única información que se envía junto con ello es la plataforma (Android o iOS) y la versión de la app.</p>
+    <p>No se envía ningún identificador de dispositivo, de usuario ni de publicidad, ni ubicación, lugares, registros de tiempo, notas u hora exacta. Los recuentos los recibe el servidor de Arrivo, alojado en Cloudflare (Cloudflare, Inc., Estados Unidos), y se guardan solo como totales diarios. Tu dirección IP se comprueba momentáneamente para bloquear solicitudes excesivas, pero no se almacena, y los recuentos no se usan para publicidad ni seguimiento. Las instalaciones anteriores a la versión 1.13 no los envían.</p>
+    <p>A partir de la versión 1.13, un único ajuste, <strong>Enviar errores y estadísticas de uso</strong> (por defecto: activado, antes llamado Enviar informes de errores), activa o desactiva tanto los informes de errores como las estadísticas de uso. Una vez desactivado, no se envía ninguno de los dos. Como los recuentos no contienen información identificativa, no es posible localizar ni eliminar la parte de un dispositivo concreto en los totales ya enviados.</p>
 
     <h2>Datos de menores</h2>
     <p>Esta app no está diseñada para menores. Si cambia el público objetivo por edad, se volverán a revisar los requisitos de la política de menores y familias de cada tienda antes del lanzamiento.</p>
