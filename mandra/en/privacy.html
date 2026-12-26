@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mandra Privacy Policy</title>
-  <meta name="description" content="Mandra privacy policy (iOS and Android): on-device storage, no data collection, operating-system backup, on-device diagnostics, local notifications.">
+  <meta name="description" content="Mandra privacy policy (iOS and Android): on-device storage, error reports and anonymous usage stats, operating-system backup, local notifications.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://support-minsukkim.github.io/mandra/en/privacy.html">
   <style>
@@ -22,9 +22,9 @@
   <nav><a href="../index.html">← Mandra</a></nav>
   <main>
     <h1>Mandra Privacy Policy</h1>
-    <p><strong>Effective date:</strong> 2026-11-26 (previous version: 2026-10-23)</p>
+    <p><strong>Effective date:</strong> 2026-12-26 (previous version: 2026-11-26)</p>
     <p><a href="../privacy.html">한국어</a> · <a href="../ja/privacy.html">日本語</a> · <a href="../zh-Hant/privacy.html">繁體中文</a> · The Korean version prevails if the two differ.</p>
-    <p class="note">Summary: Mandra has no accounts and no servers, and the developer collects no personal information. Your data is stored on your device, and a copy is kept in your own account only if your operating system's backup (iCloud or Google backup) is turned on or you turn on iCloud Sync in the iOS app.</p>
+    <p class="note">Summary: Mandra has no accounts, and your mandalart data is stored on your device. A copy is kept in your own account only if your operating system's backup (iCloud or Google backup) is turned on or you turn on iCloud Sync in the iOS app. To fix and improve the app, error reports and anonymous usage stats are sent; you can turn this off in the app's settings. The contents of your mandalarts are never sent.</p>
 
     <h2>App and developer</h2>
     <ul>
@@ -34,7 +34,7 @@
     </ul>
 
     <h2>Personal information we collect</h2>
-    <p><strong>None.</strong> Mandra has no sign-up or login and collects no personal information such as name, email, phone number or location. It contains no advertising SDKs, analytics SDKs or third-party tracking tools.</p>
+    <p>Mandra has no sign-up or login and does not collect your name, email address, phone number, location or payment information. It contains no advertising SDKs or third-party tracking tools. What is sent to fix and improve the app is described in "Error reports and anonymous usage stats" below.</p>
 
     <h2>Data created and stored on your device</h2>
     <p>The data below is stored <strong>on your device</strong> for the app to work, and is never sent to the developer's servers or to third parties. (For operating-system backup and the iOS app's iCloud Sync, see "Operating-system backup and iCloud Sync" below.)</p>
@@ -47,7 +47,7 @@
     </ul>
 
     <h2>Operating-system backup and iCloud Sync</h2>
-    <p>Mandra itself never sends your data to the developer's servers or to third parties (except to your own iCloud when you turn on iCloud Sync in the iOS app — see below). However, if your device's operating-system backup is turned on, app data (mandalarts, activity records, settings) may be backed up to <strong>your own account</strong>.</p>
+    <p>Mandra itself never sends your mandalarts or display name to the developer's servers or to third parties (except to your own iCloud when you turn on iCloud Sync in the iOS app — see below). However, if your device's operating-system backup is turned on, app data (mandalarts, activity records, settings) may be backed up to <strong>your own account</strong>.</p>
     <ul>
       <li>iOS: iCloud Backup of the device, or a computer backup</li>
       <li>Android: Google account automatic backup (including device-to-device transfer). Information that only makes sense on one device, such as the widget page position and notification schedule state, is excluded from backup.</li>
@@ -55,8 +55,15 @@
     <p>These backups are handled by Apple or Google as an operating-system feature, and the developer cannot access their contents. You can turn backups off or delete them in your device settings (iOS: Settings → Apple Account → iCloud; Android: Settings → System → Backup).</p>
     <p>The iOS app's iCloud Sync is off by default and works only if you turn it on in the App's settings. When it is on, your mandalart data (goals, categories, actions, and activity history) is stored in your own iCloud private database and synced to your other devices signed in to the same Apple Account. Your nickname and app settings are not synced. This data is kept by Apple in iCloud. The developer cannot access this data. You can turn sync off at any time in the App under Settings → Data → iCloud Sync; turning it off keeps the data on your device and the copy in iCloud. Turning it off pauses sync: changes made on this device while it is off are sent to iCloud when you turn it back on. To delete the iCloud copy, use iOS Settings → Apple Account → iCloud → Manage Storage, or run "Reset All Data" in the App while sync is on (this also deletes the data from your other synced devices). The Android app has no in-app sync.</p>
 
-    <h2>Diagnostics (on-device)</h2>
-    <p>To improve stability, the iOS app keeps crash diagnostics provided by Apple's MetricKit <strong>on the device only</strong>. These diagnostics are never sent automatically; the only way they reach the developer is Apple's standard process when you agree to share with Apple in iOS Settings (Privacy &amp; Security → Analytics &amp; Improvements). The Android app collects no diagnostics of its own (only the standard crash statistics Google Play provides when you have agreed to share them on Android).</p>
+    <h2>Error reports and anonymous usage stats</h2>
+    <p>To fix and improve the app, the two items below are sent. This is on by default, and you can turn it off in the app under Settings → Data → Send Error Reports and Usage Stats.</p>
+    <ul>
+      <li><strong>Error reports</strong>: when the App crashes or stops responding, the error details and time, app version, operating-system version, device manufacturer and model, CPU type, and whether the App was installed from the App Store or Google Play</li>
+      <li><strong>Anonymous usage stats</strong>: first launch, onboarding completed, first mandalart created (from a template or blank), first check-in, check-ins on 3 days in a week, return visits, and the days, weeks, and months in which the App was opened. These are only counted, together with the week of installation or the period concerned, the platform, and the app version.</li>
+    </ul>
+    <p>The contents of your mandalarts, your display name, and identifiers that single out a device or user are never sent.</p>
+    <p>Your personal information is not shared with third parties or sold. Error reports are processed and stored using the services of Functional Software, Inc. (Sentry, USA), and anonymous usage stats using those of Cloudflare, Inc. (USA). The IP address that is passed on during transmission is not stored.</p>
+    <p>Error reports are kept for up to 90 days. Usage totals are kept for as long as the service is operated. When you turn this off, nothing more is sent. Usage stats are counts that cannot be traced to anyone, so counts that were already sent cannot be picked out and deleted.</p>
 
     <h2>Notifications</h2>
     <p>All notifications, such as check-in reminders and the weekly report, are <strong>local notifications</strong> scheduled on the device. No push server is used. Notification permission is optional and can be turned off at any time in your device settings.</p>
@@ -67,11 +74,11 @@
       <li>You can delete individual mandalarts in the app.</li>
       <li>Copies left in an operating-system backup can be deleted in the device's backup settings.</li>
       <li>Delete the iCloud Sync copy (iOS): iCloud storage management in iOS Settings (see "Operating-system backup and iCloud Sync" above)</li>
-      <li>There are no copies on the developer's servers, so no separate deletion request is needed.</li>
+      <li>There are no copies of your mandalart data on the developer's servers, so no separate deletion request is needed.</li>
     </ul>
 
     <h2>Children's privacy</h2>
-    <p>Mandra collects no personal information from anyone, and therefore none from children.</p>
+    <p>The App is not directed at children under 14 and does not knowingly collect personal information from children under 14.</p>
 
     <h2>Planned features</h2>
     <p>If any of the following features is added, this policy will be updated before release and the change noted in the app's update notes.</p>
