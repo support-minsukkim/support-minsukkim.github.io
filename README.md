@@ -12,6 +12,7 @@ documents covering apps published by Minsuk Kim.
 - [Hymaster](https://support-minsukkim.github.io/hymaster/)
 - [Sunday20](https://support-minsukkim.github.io/sunday20/)
 - [성공비밀 (rich-note)](https://support-minsukkim.github.io/rich-note/)
+- [365days](https://support-minsukkim.github.io/365days/)
 
 Future apps should use a stable top-level path such as `/<app-slug>/` and keep
 their privacy, terms, support, and deletion documents within that directory.
